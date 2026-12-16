@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 5</title>
+    <style>
+        button {
+            background-color: rgb(2, 48, 55);
+            color: rgb(11, 243, 146);
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            animation: rotate 2s linear infinite;
+            position: absolute;
+  top: 50%;
+  left: 50%
+        }
+
+        button:hover {
+            background-color: rgb(66, 145, 229);
+            transition: background-color 0.3s ease;
+        }
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <button>Click this button</button>
+
+</body>
+</html>
